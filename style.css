@@ -1,0 +1,42 @@
+body{
+    background-image: url(background\ img.jpg)
+}
+h1,p{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 2px;
+    color: white;
+}
+form{
+margin-left: 300px;
+margin-right: 300px;
+margin-top: 100px;
+background-image: url(background\ img\ 2.jpg);
+border: 7px solid grey;
+}
+input{
+  
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    border: none;
+    color: gray;
+    border-bottom: 3px solid gray;
+    padding: 8px;
+    background-image: url(background\ img.jpg);
+    
+    
+}
+button{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    margin-bottom: 100px;
+    margin-top: 70px;
+    width: 100px;
+    height: 10opx;
+    padding-left: 25px;
+    color: white;
+    background-image: url(background\ img.jpg);
+}
